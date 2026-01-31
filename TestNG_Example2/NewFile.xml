@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite thread-count="2" name="Suite">
+  <test name="test on chrome">
+  <parameter name="browser" value="chrome"></parameter>
+    <classes>
+      <class name="TestNG_Example2.loginLogoutParameters"/>
+    </classes>
+  </test> <!-- Test -->
+  
+   <test name="test on firefox">
+  <parameter name="browser" value="firefox"></parameter>
+    <classes>
+      <class name="TestNG_Example2.loginLogoutParameters"/>
+    </classes>
+  </test> <!-- Test -->
+  
+</suite> <!-- Suite -->
